@@ -14,7 +14,8 @@ class MyApplication : Application(), ImageLoaderFactory {
         return ImageLoader.Builder(this)
             .diskCache {
                 DiskCache.Builder()
-                    .directory(cacheDir.resolve("image_cache"))
+                    //.directory(cacheDir.resolve("image_cache"))
+                    .directory(filesDir.resolve("image_cache"))
                     .maxSizeBytes(250L * 1024 * 1024) // 250MB cache
                     .build()
             }

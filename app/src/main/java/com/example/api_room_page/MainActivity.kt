@@ -23,7 +23,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             Api_room_pageTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    MainScreen(modifier = Modifier.padding(innerPadding))
+                        MainScreen(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
