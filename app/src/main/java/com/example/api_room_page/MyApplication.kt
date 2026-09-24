@@ -5,10 +5,23 @@ import coil.ImageLoader
 import coil.ImageLoaderFactory
 import coil.disk.DiskCache
 import coil.memory.MemoryCache
+import com.example.api_room_page.upload.di.uploadKoinModule
 import dagger.hilt.android.HiltAndroidApp
+import org.koin.android.ext.koin.androidContext
+import org.koin.core.context.startKoin
 
 @HiltAndroidApp
 class MyApplication : Application(), ImageLoaderFactory {
+
+   /* override fun onCreate() {
+        super.onCreate()
+
+        // Initialize Koin and pass uploadKoinModule
+        startKoin {
+            androidContext(this@MyApplication)
+            modules(uploadKoinModule)
+        }
+    }*/
 
     override fun newImageLoader(): ImageLoader {
         return ImageLoader.Builder(this)
